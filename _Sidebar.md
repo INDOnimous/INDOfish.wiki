@@ -1,1 +1,1 @@
-We cameing ini this world to kill you bot
+We comeing ini this world to kill you bot
